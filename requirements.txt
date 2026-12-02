@@ -1,1 +1,1 @@
-minimum balance:10000
+﻿minimum balance: 500
